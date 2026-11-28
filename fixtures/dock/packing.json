@@ -1,0 +1,26 @@
+{
+  "unbreakable": {
+    "jade-A": 2,
+    "jade-B": 2,
+    "amber-A": 1,
+    "amber-B": 2
+  },
+  "orders": [
+    {
+      "holder": "K",
+      "allowed": [
+        "amber-A",
+        "jade-B"
+      ],
+      "min_value": 4
+    },
+    {
+      "holder": "W",
+      "allowed": [
+        "amber-B",
+        "jade-A"
+      ],
+      "min_value": 3
+    }
+  ]
+}

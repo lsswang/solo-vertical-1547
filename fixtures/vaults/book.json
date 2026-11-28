@@ -1,0 +1,47 @@
+{
+  "assets": {
+    "amber": {
+      "price": 3,
+      "unit": 1
+    },
+    "jade": {
+      "price": 2,
+      "unit": 2
+    }
+  },
+  "vaults": [
+    {
+      "id": "a",
+      "debt": 12,
+      "lots": {
+        "amber-A": 4,
+        "jade-A": 2
+      }
+    },
+    {
+      "id": "b",
+      "debt": 10,
+      "lots": {
+        "amber-B": 2,
+        "jade-B": 4
+      }
+    }
+  ],
+  "cap_per_window": 15,
+  "request": [
+    {
+      "id": "K",
+      "coins": 9
+    },
+    {
+      "id": "W",
+      "coins": 6
+    }
+  ],
+  "lot_types": {
+    "amber-A": "amber",
+    "amber-B": "amber",
+    "jade-A": "jade",
+    "jade-B": "jade"
+  }
+}
